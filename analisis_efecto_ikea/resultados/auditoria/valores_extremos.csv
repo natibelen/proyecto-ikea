@@ -1,0 +1,9 @@
+﻿id_registro,session_code,group,object_type,difficulty,price_clp,z_modificado
+Constructores.csv:47,1,construccion,collar,1,100.0,-5.66
+Constructores.csv:48,1,construccion,collar,2,150.0,-4.98
+Constructores.csv:49,1,construccion,collar,3,200.0,-4.5
+Constructores.csv:59,16,construccion,collar,1,300.0,-3.83
+Constructores.csv:61,16,construccion,collar,3,100.0,-5.66
+Constructores.csv:44,1,construccion,pulsera,1,100.0,-4.5
+Constructores.csv:45,1,construccion,pulsera,2,150.0,-3.83
+Constructores.csv:58,16,construccion,pulsera,3,100.0,-4.5

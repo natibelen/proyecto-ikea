@@ -1,4 +1,4 @@
-﻿difficulty,observacion,construccion,diferencia_porcentual
-1,2148.17,2573.62,19.81
-2,2399.79,3269.55,36.24
-3,2663.69,4339.48,62.91
+﻿difficulty,n_construccion,n_observacion,precio_geometrico_construccion_clp,precio_geometrico_observacion_clp,brecha_log,diferencia_porcentual,ic95_pct_inferior,ic95_pct_superior
+1,15,15,1396.3729,2468.5777,-0.5698,-43.4341,-70.7123,9.2507
+2,15,15,1675.3819,2649.3687,-0.4583,-36.763,-65.5463,16.0665
+3,15,15,1596.7236,2955.8362,-0.6158,-45.9806,-73.4852,10.0552

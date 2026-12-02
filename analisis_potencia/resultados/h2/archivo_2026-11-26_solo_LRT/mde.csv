@@ -1,0 +1,13 @@
+﻿escenario_e,sigma_e,n_por_grupo,prueba,delta_minimo,prima_adicional_minima_pct,delta_minimo_en_unidades_de_sigma_e
+alto,0.4000,15,lrt,0.4500,56.8000,1.1200
+alto,0.4000,15,tendencia,0.4240,52.8000,1.0600
+alto,0.4000,30,lrt,0.3180,37.4000,0.7900
+alto,0.4000,30,tendencia,0.2920,34.0000,0.7300
+bajo,0.1500,15,lrt,0.1700,18.6000,1.1300
+bajo,0.1500,15,tendencia,0.1610,17.5000,1.0800
+bajo,0.1500,30,lrt,0.1200,12.8000,0.8000
+bajo,0.1500,30,tendencia,0.1120,11.8000,0.7500
+medio,0.2500,15,lrt,0.2810,32.4000,1.1200
+medio,0.2500,15,tendencia,0.2640,30.2000,1.0600
+medio,0.2500,30,lrt,0.1990,22.0000,0.8000
+medio,0.2500,30,tendencia,0.1850,20.3000,0.7400

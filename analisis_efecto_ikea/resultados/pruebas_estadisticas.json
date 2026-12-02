@@ -1,33 +1,206 @@
 {
-  "H1_welch_y_cohen": {
+  "protocolo": "PROTOCOLO_ANALISIS.md (versión 1.0, 2026-12-02)",
+  "H1_welch_hedges": {
     "estado": "ok",
-    "n_construccion": 3,
-    "n_observacion": 3,
-    "t": 5.22625,
-    "grados_libertad": 3.9062,
-    "p_bilateral": 0.006830758495017844,
-    "cohen_d": 4.2672,
-    "media_geometrica_construccion_clp": 3317.59,
-    "media_geometrica_observacion_clp": 2394.65,
-    "diferencia_logaritmica": 0.326,
-    "diferencia_porcentual": 38.54,
-    "ic95_porcentaje_inferior": 16.32,
-    "ic95_porcentaje_superior": 65.01
+    "n_construccion": 15,
+    "n_observacion": 15,
+    "t": -1.76932,
+    "grados_libertad": 20.3847,
+    "p_bilateral": 0.09180058053593153,
+    "media_geometrica_construccion_clp": 1551.61,
+    "media_geometrica_observacion_clp": 2683.84,
+    "diferencia_logaritmica": -0.54796,
+    "error_estandar_log": 0.3097,
+    "ic95_diferencia_logaritmica": [
+      -1.1932,
+      0.09728
+    ],
+    "diferencia_porcentual": -42.19,
+    "ic95_porcentaje_inferior": -69.68,
+    "ic95_porcentaje_superior": 10.22,
+    "cohen_d": -0.6461,
+    "cohen_d_ic95": [
+      -1.3758,
+      0.0946
+    ],
+    "hedges_g": -0.6286,
+    "hedges_g_ic95": [
+      -1.3386,
+      0.0921
+    ],
+    "factor_hedges_J": 0.97293,
+    "de_conjunta_log": 0.84815,
+    "de_construccion_log": 1.07658,
+    "de_observacion_log": 0.52884,
+    "razon_varianzas": 4.1442,
+    "nota_metodos": "p e IC de la diferencia: Welch (no supone varianzas iguales). d y g usan la DE conjunta; con grupos de igual tamaño coincide con la DE promedio √((s1²+s2²)/2). IC de d por inversión de la t no central (gl = n1+n2−2); g = J·d y su IC = J·IC(d)."
+  },
+  "H1_decision": {
+    "codigo": "sin_evidencia_suficiente",
+    "texto": "No hay evidencia suficiente para H1 (p = 0,092); diferencia -42,2 % (IC 95 % -69,7 % a +10,2 %). Esto no demuestra que el efecto no exista: el IC indica qué tamaños siguen siendo compatibles con los datos."
   },
   "H2_modelo_mixto": {
     "estado": "ok",
-    "n_participantes": 6,
-    "chi2_interaccion": 44.28381,
+    "n_participantes": 30,
+    "n_registros": 180,
+    "formula_sin_interaccion": "log_precio ~ C(group) + C(difficulty) + C(object_type)",
+    "formula_con_interaccion": "log_precio ~ C(group) * C(difficulty) + C(object_type)",
+    "metodo": "ML (reml=False), intercepto aleatorio por participante",
+    "chi2_interaccion": 2.4379,
     "grados_libertad": 2,
-    "p_interaccion": 2.420432879760706e-10,
+    "p_interaccion": 0.2955404023080791,
     "coeficientes": {
-      "Intercept": 8.58574,
-      "C(group)[T.observacion]": -0.1807,
-      "C(difficulty)[T.2]": 0.23934,
-      "C(difficulty)[T.3]": 0.52244,
-      "C(object_type)[T.pulsera]": -1.46535,
-      "C(group)[T.observacion]:C(difficulty)[T.2]": -0.12857,
-      "C(group)[T.observacion]:C(difficulty)[T.3]": -0.30734
+      "Intercept": 7.49115,
+      "C(group)[T.observacion]": 0.56976,
+      "C(difficulty)[T.2]": 0.18216,
+      "C(difficulty)[T.3]": 0.13408,
+      "C(object_type)[T.pulsera]": -0.49903,
+      "C(group)[T.observacion]:C(difficulty)[T.2]": -0.11148,
+      "C(group)[T.observacion]:C(difficulty)[T.3]": 0.04606
+    },
+    "errores_estandar": {
+      "Intercept": 0.21676,
+      "C(group)[T.observacion]": 0.30509,
+      "C(difficulty)[T.2]": 0.07307,
+      "C(difficulty)[T.3]": 0.07307,
+      "C(object_type)[T.pulsera]": 0.04219,
+      "C(group)[T.observacion]:C(difficulty)[T.2]": 0.10334,
+      "C(group)[T.observacion]:C(difficulty)[T.3]": 0.10334
+    },
+    "ic95_wald": {
+      "Intercept": [
+        7.06631,
+        7.91598
+      ],
+      "C(group)[T.observacion]": [
+        -0.02819,
+        1.16772
+      ],
+      "C(difficulty)[T.2]": [
+        0.03894,
+        0.32538
+      ],
+      "C(difficulty)[T.3]": [
+        -0.00915,
+        0.2773
+      ],
+      "C(object_type)[T.pulsera]": [
+        -0.58172,
+        -0.41634
+      ],
+      "C(group)[T.observacion]:C(difficulty)[T.2]": [
+        -0.31403,
+        0.09106
+      ],
+      "C(group)[T.observacion]:C(difficulty)[T.3]": [
+        -0.15648,
+        0.24861
+      ]
+    },
+    "brechas_log_implicadas_por_el_modelo": {
+      "nivel_1": -0.56976,
+      "nivel_2": -0.45828,
+      "nivel_3": -0.61583
+    },
+    "brechas_pct_implicadas_por_el_modelo": {
+      "nivel_1": -43.43,
+      "nivel_2": -36.76,
+      "nivel_3": -45.98
+    },
+    "componentes_varianza": {
+      "varianza_entre_participantes_sigma_u2": 0.658031,
+      "varianza_residual_sigma_e2": 0.080095,
+      "de_entre_participantes_sigma_u": 0.81119,
+      "de_residual_sigma_e": 0.28301,
+      "icc": 0.8915,
+      "nota": "Estimaciones ML del modelo con interacción (levemente sesgadas hacia abajo con muestras pequeñas)."
+    },
+    "nota_signos": "Referencias del modelo: construccion, dificultad 1 y collar. Los coeficientes de grupo e interacción están escritos como OBSERVACIÓN − CONSTRUCCIÓN. Brecha (construcción − observación) en log: nivel 1 = −β_obs; nivel k = −(β_obs + β_obs:k). Que la brecha crezca del nivel 1 al 3 equivale a β_obs:3 NEGATIVO. Prima adicional del nivel 3 frente al 1 = exp(−β_obs:3) − 1."
+  },
+  "H2_contraste_tendencia": {
+    "estado": "ok",
+    "n_construccion": 15,
+    "n_observacion": 15,
+    "cambio_medio_construccion_log": 0.13408,
+    "cambio_medio_observacion_log": 0.18014,
+    "cambio_medio_construccion_pct": 14.35,
+    "cambio_medio_observacion_pct": 19.74,
+    "estimacion_log": -0.04606,
+    "error_estandar_log": 0.11876,
+    "ic95_log": [
+      -0.29615,
+      0.20402
+    ],
+    "incremento_proporcional_brecha_pct": -4.5,
+    "ic95_pct": [
+      -25.63,
+      22.63
+    ],
+    "t": -0.38786,
+    "grados_libertad": 17.4439,
+    "p_bilateral": 0.7028082973665283,
+    "construccion_con_cambio_positivo": "8 de 15",
+    "observacion_con_cambio_positivo": "12 de 15",
+    "interpretacion_estimacion": "Cuánto mayor (en proporción) es la prima de los constructores en el nivel difícil que en el fácil: exp(estimación) − 1."
+  },
+  "H2_brechas_por_nivel": [
+    {
+      "difficulty": 1,
+      "n_construccion": 15,
+      "n_observacion": 15,
+      "precio_geometrico_construccion_clp": 1396.3729,
+      "precio_geometrico_observacion_clp": 2468.5777,
+      "brecha_log": -0.5698,
+      "diferencia_porcentual": -43.4341,
+      "ic95_pct_inferior": -70.7123,
+      "ic95_pct_superior": 9.2507
+    },
+    {
+      "difficulty": 2,
+      "n_construccion": 15,
+      "n_observacion": 15,
+      "precio_geometrico_construccion_clp": 1675.3819,
+      "precio_geometrico_observacion_clp": 2649.3687,
+      "brecha_log": -0.4583,
+      "diferencia_porcentual": -36.763,
+      "ic95_pct_inferior": -65.5463,
+      "ic95_pct_superior": 16.0665
+    },
+    {
+      "difficulty": 3,
+      "n_construccion": 15,
+      "n_observacion": 15,
+      "precio_geometrico_construccion_clp": 1596.7236,
+      "precio_geometrico_observacion_clp": 2955.8362,
+      "brecha_log": -0.6158,
+      "diferencia_porcentual": -45.9806,
+      "ic95_pct_inferior": -73.4852,
+      "ic95_pct_superior": 10.0552
     }
+  ],
+  "H2_decision": {
+    "codigo": "sin_evidencia_suficiente",
+    "regla_conjunta_cumplida": false,
+    "lrt_significativa": false,
+    "tendencia_significativa": false,
+    "tendencia_positiva": false,
+    "brechas_ordenadas_n1_n2_n3": false,
+    "texto": "Sin evidencia suficiente de que la brecha cambie con la dificultad (LRT p = 0,296; contraste -4,5 % (IC 95 % -25,6 % a +22,6 %), p = 0,703). No demuestra que no exista: el IC indica qué aumentos siguen siendo compatibles con los datos."
+  },
+  "influencia_leave_one_out": {
+    "estado": "ok",
+    "nota": "Descriptivo. No se usa para excluir participantes.",
+    "h1_estimacion_completa_pct": -42.19,
+    "h1_rango_pct": [
+      -49.32,
+      -31.5
+    ],
+    "h1_participantes_que_cambian_conclusion": [],
+    "h2_estimacion_completa_pct": -4.5,
+    "h2_rango_pct": [
+      -10.28,
+      2.79
+    ],
+    "h2_participantes_que_cambian_conclusion_del_contraste": []
   }
 }

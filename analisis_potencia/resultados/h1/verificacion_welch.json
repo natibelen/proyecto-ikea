@@ -1,0 +1,30 @@
+[
+  {
+    "n_por_grupo": 15,
+    "d": 1.06,
+    "potencia_formula": 0.8001,
+    "potencia_welch_simulada": 0.7985,
+    "simulaciones": 20000
+  },
+  {
+    "n_por_grupo": 15,
+    "d": 0.8,
+    "potencia_formula": 0.5618,
+    "potencia_welch_simulada": 0.5657,
+    "simulaciones": 20000
+  },
+  {
+    "n_por_grupo": 30,
+    "d": 0.74,
+    "potencia_formula": 0.8046,
+    "potencia_welch_simulada": 0.8067,
+    "simulaciones": 20000
+  },
+  {
+    "n_por_grupo": 30,
+    "d": 0.5,
+    "potencia_formula": 0.4778,
+    "potencia_welch_simulada": 0.475,
+    "simulaciones": 20000
+  }
+]

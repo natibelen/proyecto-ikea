@@ -1,0 +1,62 @@
+[
+  {
+    "n_por_grupo": 15,
+    "delta": 0.0,
+    "sigma_e": 0.25,
+    "sigma_s": 0.0,
+    "simulaciones": 1000,
+    "ajustes_no_convergentes": 0,
+    "motivos_no_convergencia": [],
+    "max_dif_abs_chi2": 5.058012085501495e-06,
+    "mediana_dif_abs_chi2": 2.5535895976508405e-06,
+    "decisiones_iguales_pct": 100.0,
+    "rechazos_modelo_real": 64,
+    "rechazos_version_rapida": 64,
+    "ajustes_validos": 1000,
+    "tasa_rechazo_modelo_real": 0.064,
+    "tasa_rechazo_ic95": [
+      0.050436200803323686,
+      0.08090073264852153
+    ]
+  },
+  {
+    "n_por_grupo": 15,
+    "delta": 0.0,
+    "sigma_e": 0.25,
+    "sigma_s": 0.1,
+    "simulaciones": 1000,
+    "ajustes_no_convergentes": 0,
+    "motivos_no_convergencia": [],
+    "max_dif_abs_chi2": 5.114784012327789e-06,
+    "mediana_dif_abs_chi2": 2.4268477026856417e-06,
+    "decisiones_iguales_pct": 100.0,
+    "rechazos_modelo_real": 90,
+    "rechazos_version_rapida": 90,
+    "ajustes_validos": 1000,
+    "tasa_rechazo_modelo_real": 0.09,
+    "tasa_rechazo_ic95": [
+      0.07379614919899842,
+      0.10934179280847069
+    ]
+  },
+  {
+    "n_por_grupo": 15,
+    "delta": 0.2,
+    "sigma_e": 0.25,
+    "sigma_s": 0.0,
+    "simulaciones": 333,
+    "ajustes_no_convergentes": 0,
+    "motivos_no_convergencia": [],
+    "max_dif_abs_chi2": 5.155872842443898e-06,
+    "mediana_dif_abs_chi2": 2.488936407196718e-06,
+    "decisiones_iguales_pct": 100.0,
+    "rechazos_modelo_real": 165,
+    "rechazos_version_rapida": 165,
+    "ajustes_validos": 333,
+    "tasa_rechazo_modelo_real": 0.4954954954954955,
+    "tasa_rechazo_ic95": [
+      0.44215342610096736,
+      0.5489403068083855
+    ]
+  }
+]

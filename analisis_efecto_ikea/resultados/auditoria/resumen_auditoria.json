@@ -1,0 +1,49 @@
+{
+  "fecha_procesamiento": "2026-12-02T16:45:21",
+  "entrada": "..\\datos",
+  "modo": "real",
+  "archivos": [
+    {
+      "archivo": "Constructores.csv",
+      "estado": "leido",
+      "registros": 96,
+      "detalle": ""
+    },
+    {
+      "archivo": "Observadores.csv",
+      "estado": "leido",
+      "registros": 90,
+      "detalle": ""
+    }
+  ],
+  "archivos_encontrados": 2,
+  "archivos_leidos": 2,
+  "registros_originales": 186,
+  "participant_ids_originales": 31,
+  "sesiones_originales": 31,
+  "registros_por_disposicion": {
+    "excluido_demo": 6,
+    "excluido_no_completado": 0,
+    "fila_invalida": 0,
+    "fila_duplicada": 0,
+    "sesion_excluida": 0,
+    "valido": 180
+  },
+  "sesiones_por_estado": {
+    "incluida": 30,
+    "demo": 1
+  },
+  "sesiones_excluidas_por_motivo": {},
+  "sesiones_incompletas": 0,
+  "registros_con_normalizaciones": 0,
+  "normalizaciones_por_campo": {},
+  "valores_extremos_informativos": 8,
+  "participantes_validos": 30,
+  "participantes_construccion": 15,
+  "participantes_observacion": 15,
+  "registros_validos": 180,
+  "columnas_excluidas_del_analisis": [
+    "response_time_s"
+  ],
+  "avisos": []
+}

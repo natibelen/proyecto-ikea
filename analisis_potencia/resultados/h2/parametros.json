@@ -1,0 +1,197 @@
+{
+  "semilla": 20261126,
+  "simulaciones_por_escenario": 5000,
+  "alfa": 0.05,
+  "potencia_objetivo": 0.8,
+  "n_por_grupo": [
+    15,
+    20,
+    25,
+    30,
+    40,
+    50,
+    60,
+    80,
+    100
+  ],
+  "deltas": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "n_sensibilidad": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    50,
+    60
+  ],
+  "deltas_finos": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3,
+    0.325,
+    0.35,
+    0.375,
+    0.4,
+    0.425,
+    0.45,
+    0.475,
+    0.5,
+    0.525,
+    0.55,
+    0.575,
+    0.6,
+    0.625,
+    0.65,
+    0.675,
+    0.7
+  ],
+  "sigma_e": {
+    "bajo": 0.15,
+    "medio": 0.25,
+    "alto": 0.4
+  },
+  "sigma_u": 0.7,
+  "sigma_s": {
+    "sin": 0.0,
+    "con": 0.1
+  },
+  "efectos_fijos": {
+    "b0": 6.907755278982137,
+    "dificultad": [
+      0.0,
+      0.15,
+      0.3
+    ],
+    "collar": 0.4,
+    "brecha_1": 0.2
+  },
+  "patrones": {
+    "creciente": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "decreciente": [
+      1.0,
+      0.5,
+      0.0
+    ],
+    "solo_medio": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "delta_patrones": 0.2,
+  "tasas_perdida": [
+    0.1,
+    0.2
+  ],
+  "robustez": {
+    "referencia": {
+      "parametros": {},
+      "descripcion": "Supuestos del modelo cumplidos"
+    },
+    "pendiente_0.10": {
+      "parametros": {
+        "sigma_s": 0.1
+      },
+      "descripcion": "Las personas difieren en su reacción a la dificultad (σs = 0,10)"
+    },
+    "pendiente_0.20": {
+      "parametros": {
+        "sigma_s": 0.2
+      },
+      "descripcion": "Diferencias individuales fuertes en la reacción (σs = 0,20)"
+    },
+    "colas_pesadas_t3": {
+      "parametros": {
+        "residuo": "t3"
+      },
+      "descripcion": "Residuos con colas pesadas (t de Student, 3 gl)"
+    },
+    "precios_redondeados": {
+      "parametros": {
+        "redondeo": true
+      },
+      "descripcion": "Precios redondeados a cifras redondas (1.000, 1.500, 850…)"
+    },
+    "n_desiguales": {
+      "parametros": {
+        "factor_n_obs": 0.6666666666666666
+      },
+      "descripcion": "Grupos desiguales (observadores = 2/3 de los constructores)"
+    },
+    "hetero_obs_mas_variables": {
+      "parametros": {
+        "sigma_e_obs_factor": 1.6,
+        "factor_n_obs": 0.6666666666666666
+      },
+      "descripcion": "Observadores más variables (σe ×1,6) y menos numerosos (2/3)"
+    },
+    "hetero_constr_mas_variables": {
+      "parametros": {
+        "sigma_e_obs_factor": 0.625,
+        "factor_n_obs": 0.6666666666666666
+      },
+      "descripcion": "Constructores más variables (σe ×1,6) y más numerosos"
+    },
+    "n_muy_pequeno": {
+      "parametros": {
+        "n": [
+          8
+        ]
+      },
+      "descripcion": "Muestra muy pequeña (8 por grupo)"
+    },
+    "combinado": {
+      "parametros": {
+        "sigma_s": 0.1,
+        "residuo": "t3",
+        "redondeo": true
+      },
+      "descripcion": "Combinado: pendiente 0,10 + colas pesadas + redondeo"
+    }
+  },
+  "n_robustez": [
+    15,
+    30
+  ],
+  "deltas_robustez": [
+    0.0,
+    0.2
+  ],
+  "regla_de_decision": "LRT p < 0,05 Y contraste de tendencia p < 0,05 con estimación > 0",
+  "registros_por_participante": 6,
+  "figuras": [
+    "sensibilidad_mde_vs_n.png",
+    "sensibilidad_n15_n30.png",
+    "potencia_vs_n_conjunta.png",
+    "potencia_vs_n_lrt.png",
+    "potencia_vs_n_tendencia.png",
+    "n_requerido_80.png",
+    "patrones_interaccion_n30.png",
+    "error_tipo1_n15.png",
+    "robustez_error_tipo1_n15.png"
+  ],
+  "segundos": 278.8
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "n_por_grupo": 15,
+    "delta": 0.0,
+    "sigma_e": 0.25,
+    "sigma_s": 0.0,
+    "simulaciones": 1000,
+    "ajustes_no_convergentes": 0,
+    "motivos_no_convergencia": [],
+    "max_dif_abs_chi2": 5.058012085501495e-06,
+    "mediana_dif_abs_chi2": 2.5535895976508405e-06,
+    "max_dif_abs_estimacion_tendencia": 4.994553017429078e-06,
+    "decisiones_iguales_pct": 100.0,
+    "decisiones_regla_conjunta_iguales_pct": 100.0,
+    "rechazos_modelo_real": 64,
+    "rechazos_version_rapida": 64,
+    "respaldos_regla_conjunta_real": 9,
+    "ajustes_validos": 1000,
+    "tasa_rechazo_lrt_real": 0.064,
+    "tasa_rechazo_lrt_ic95": [
+      0.050436200803323686,
+      0.08090073264852153
+    ],
+    "tasa_regla_conjunta_real": 0.009,
+    "tasa_regla_conjunta_ic95": [
+      0.004742060644263262,
+      0.017015816247608312
+    ]
+  },
+  {
+    "n_por_grupo": 15,
+    "delta": 0.0,
+    "sigma_e": 0.25,
+    "sigma_s": 0.1,
+    "simulaciones": 1000,
+    "ajustes_no_convergentes": 0,
+    "motivos_no_convergencia": [],
+    "max_dif_abs_chi2": 5.114784012327789e-06,
+    "mediana_dif_abs_chi2": 2.4268477026856417e-06,
+    "max_dif_abs_estimacion_tendencia": 4.999847309256067e-06,
+    "decisiones_iguales_pct": 100.0,
+    "decisiones_regla_conjunta_iguales_pct": 100.0,
+    "rechazos_modelo_real": 90,
+    "rechazos_version_rapida": 90,
+    "respaldos_regla_conjunta_real": 20,
+    "ajustes_validos": 1000,
+    "tasa_rechazo_lrt_real": 0.09,
+    "tasa_rechazo_lrt_ic95": [
+      0.07379614919899842,
+      0.10934179280847069
+    ],
+    "tasa_regla_conjunta_real": 0.02,
+    "tasa_regla_conjunta_ic95": [
+      0.012983682872721839,
+      0.030690005331144462
+    ]
+  },
+  {
+    "n_por_grupo": 15,
+    "delta": 0.2,
+    "sigma_e": 0.25,
+    "sigma_s": 0.0,
+    "simulaciones": 333,
+    "ajustes_no_convergentes": 0,
+    "motivos_no_convergencia": [],
+    "max_dif_abs_chi2": 5.155872842443898e-06,
+    "mediana_dif_abs_chi2": 2.488936407196718e-06,
+    "max_dif_abs_estimacion_tendencia": 4.980091283551813e-06,
+    "decisiones_iguales_pct": 100.0,
+    "decisiones_regla_conjunta_iguales_pct": 100.0,
+    "rechazos_modelo_real": 165,
+    "rechazos_version_rapida": 165,
+    "respaldos_regla_conjunta_real": 152,
+    "ajustes_validos": 333,
+    "tasa_rechazo_lrt_real": 0.4954954954954955,
+    "tasa_rechazo_lrt_ic95": [
+      0.44215342610096736,
+      0.5489403068083855
+    ],
+    "tasa_regla_conjunta_real": 0.45645645645645644,
+    "tasa_regla_conjunta_ic95": [
+      0.4037580076579851,
+      0.5101480771324275
+    ]
+  }
+]
