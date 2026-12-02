@@ -1,0 +1,4 @@
+﻿difficulty,n_participantes,n_registros,tiempo_construccion_mediana_s,tiempo_q1_s,tiempo_q3_s,errores_media,pct_registros_con_errores,retiros_media,pct_registros_con_retiros,registros_sin_dato
+1,15,30,19.82,16.18,25.45,0.0,0.0,0.07,6.67,0
+2,15,30,20.19,16.62,29.23,0.0,0.0,0.1,6.67,0
+3,15,30,22.04,19.27,26.26,0.0,0.0,0.07,6.67,0

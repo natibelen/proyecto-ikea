@@ -61,10 +61,18 @@ En la hoja: pestaña **respuestas** → **Archivo → Descargar → Valores sepa
 
 ```bash
 cd analisis_efecto_ikea
-python analizar.py --input datos --output resultados
+python analizar.py --input ../datos --output resultados --solo-auditoria   # primero: revisar la validación de los datos
+python analizar.py --input ../datos --output resultados                    # después: análisis completo
 ```
+
+## Análisis de datos
+
+| Carpeta | Qué contiene |
+|---|---|
+| [`datos/`](datos/) | Datos del experimento: `Constructores.csv` y `Observadores.csv` |
+| [`analisis_efecto_ikea/`](analisis_efecto_ikea/README.md) | Análisis de los datos experimentales: validación con informe de auditoría, H1, H2 y variabilidad individual. El protocolo definitivo, con las reglas de decisión, está en `analisis_efecto_ikea/PROTOCOLO_ANALISIS.md` |
+| [`analisis_potencia/`](analisis_potencia/README.md) | Análisis de potencia y sensibilidad de H1 y H2, separado del análisis de datos y sin datos reales |
 
 ### Privacidad
 
-- **Este repositorio es público.** No subas a GitHub CSV con respuestas reales: guárdenlos en la hoja de Google y en sus computadores. El consentimiento menciona un repositorio *privado*; si quieren guardar datos en GitHub, hagan privado el repositorio (GitHub Pages en repositorios privados requiere GitHub Pro, gratis con GitHub Student Developer Pack).
 - La URL del script queda visible en el código de la página. Por eso el script solo informa qué **números** ya tienen respuestas (nunca precios ni tiempos) y valida cada fila que recibe; filas con formato inválido se descartan.

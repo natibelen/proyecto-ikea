@@ -1,0 +1,4 @@
+﻿escenario_sigma_e,sigma_u,sigma_e,icc,efecto_de_diseno,observaciones_efectivas_por_persona,de_promedio_por_persona
+bajo,0.7,0.15,0.956,5.78,1.04,0.703
+medio,0.7,0.25,0.887,5.43,1.1,0.707
+alto,0.7,0.4,0.754,4.77,1.26,0.719

@@ -1,0 +1,9 @@
+{
+  "estado": "ok",
+  "filas_comparadas": 378,
+  "max_dif_abs_potencia_lrt": 0.0,
+  "max_dif_abs_potencia_f": 0.0,
+  "max_dif_abs_potencia_tendencia": 0.0,
+  "simulaciones_actuales": 5000,
+  "simulaciones_anteriores": 5000
+}
