@@ -111,6 +111,7 @@ Todas las pruebas usan **ln(precio)**.
 | `pruebas_estadisticas.json` | Todos los resultados numéricos y las decisiones de H1 y H2 |
 | `resumen_resultados.md` | Resumen legible con las decisiones y las advertencias de interpretación |
 | `h1_valoraciones_individuales.png` | Un punto por participante, con la media geométrica e IC por grupo |
+| `h1_valoraciones_todas.png` | Un punto por valoración (6 por persona), con la misma media geométrica e IC por persona |
 | `h2_trayectorias_individuales.png` | Trayectoria de cada participante en los 3 niveles, por grupo |
 | `h2_cambio_individual.png` | Cambio individual entre el nivel fácil y el difícil, por grupo |
 | `diferencia_porcentual_por_dificultad.png` | Brecha por nivel con IC 95 % |
