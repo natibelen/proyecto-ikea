@@ -128,6 +128,37 @@ def h1_individuales(pp: pd.DataFrame, salida: Path) -> str:
     return _guardar(fig, salida, "h1_valoraciones_individuales.png")
 
 
+def h1_todas_valoraciones(datos: pd.DataFrame, pp: pd.DataFrame, salida: Path) -> str:
+    """H1: un punto por valoración (6 por persona) con la misma media geométrica e IC 95 % por persona.
+
+    El IC se calcula sobre el promedio de ln precio de cada persona, igual que en H1,
+    porque las 6 valoraciones de una misma persona no son independientes.
+    """
+    fig, ax = plt.subplots(figsize=(6.5, 4.6))
+    for k, grupo in enumerate(ORDEN):
+        sub = datos[datos.group == grupo]
+        if sub.empty:
+            continue
+        ax.scatter(k + _jitter(len(sub), 21 + k, ancho=0.18), sub["price_clp"], s=18, color=COLOR[grupo],
+                   alpha=0.45, edgecolor="white", linewidth=0.5, zorder=3)
+        m, lo, hi = _media_ic(pp.loc[pp.group == grupo, "media_log"])
+        ax.errorbar([k + 0.36], [np.exp(m)], yerr=[[np.exp(m) - np.exp(lo)], [np.exp(hi) - np.exp(m)]] if np.isfinite(lo) else None,
+                    fmt="o", color=TINTA, markersize=7, capsize=4, linewidth=1.5, zorder=4)
+        ax.annotate(f"{_clp(np.exp(m))}", (k + 0.36, np.exp(m)), textcoords="offset points", xytext=(8, -3), fontsize=8, color=TINTA)
+    _eje_clp(ax)
+    etiquetas = [f"{NOMBRE[g]}\n({int((datos.group == g).sum())} valoraciones, {int((pp.group == g).sum())} personas)"
+                 for g in ORDEN]
+    ax.set_xticks([0, 1], etiquetas)
+    ax.set_xlim(-0.5, 1.8)
+    ax.grid(axis="x", visible=False)
+    ax.set_ylabel("Precio asignado (CLP, escala log)")
+    ax.set_title("H1: todas las valoraciones por grupo", loc="left")
+    fig.text(0.01, -0.02, "Puntos: cada valoración (6 por persona). Negro: media geométrica del grupo con IC 95 % calculado\n"
+             "por persona, porque las 6 valoraciones de una persona no son independientes.", color=TINTA2, fontsize=8)
+    fig.tight_layout()
+    return _guardar(fig, salida, "h1_valoraciones_todas.png")
+
+
 def h2_trayectorias(pp: pd.DataFrame, salida: Path) -> str:
     """H2: trayectoria de cada participante a través de los tres niveles, un panel por grupo."""
     fig, ejes = plt.subplots(1, 2, figsize=(10, 4.4), sharey=True)
@@ -244,6 +275,7 @@ def crear_graficos(datos: pd.DataFrame, pp: pd.DataFrame, brechas: pd.DataFrame,
     salida.mkdir(parents=True, exist_ok=True)
     nombres = precios_por_joya(datos, salida)
     nombres.append(h1_individuales(pp, salida))
+    nombres.append(h1_todas_valoraciones(datos, pp, salida))
     nombres.append(h2_trayectorias(pp, salida))
     nombres.append(h2_cambio_individual(pp, tendencia, salida))
     if brechas["brecha_log"].notna().all():

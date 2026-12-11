@@ -1,6 +1,6 @@
 # Resultados del análisis — Efecto IKEA digital
 
-- Procesamiento: 2026-12-02T16:45:21 · protocolo aplicado: `PROTOCOLO_ANALISIS.md (versión 1.0, 2026-12-02)`.
+- Procesamiento: 2026-12-11T03:13:41 · protocolo aplicado: `PROTOCOLO_ANALISIS.md (versión 1.0, 2026-12-02)`.
 - Participantes válidos: **30** (construcción 15; observación 15); registros válidos: 180. Detalle de exclusiones en `auditoria/informe_auditoria.md`.
 
 ## H1 — ¿Los constructores asignan precios mayores?
@@ -51,5 +51,5 @@ _Signos del modelo:_ Referencias del modelo: construccion, dificultad 1 y collar
 
 ## Archivos
 
-Figuras: `precios_pulseras.png`, `precios_collares.png`, `h1_valoraciones_individuales.png`, `h2_trayectorias_individuales.png`, `h2_cambio_individual.png`, `diferencia_porcentual_por_dificultad.png`, `influencia_leave_one_out.png`.
+Figuras: `precios_pulseras.png`, `precios_collares.png`, `h1_valoraciones_individuales.png`, `h1_valoraciones_todas.png`, `h2_trayectorias_individuales.png`, `h2_cambio_individual.png`, `diferencia_porcentual_por_dificultad.png`, `influencia_leave_one_out.png`.
 Tablas: `descriptivos.csv` (registros), `descriptivos_participantes.csv` (participantes), `precios_geometricos_por_nivel.csv`, `diferencias_porcentuales.csv` (brechas con IC), `valoraciones_por_participante.csv`, `leave_one_out.csv`, `conductual_constructores.csv`, `pruebas_estadisticas.json`.

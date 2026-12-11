@@ -283,7 +283,7 @@ class TestFlujoCompleto(unittest.TestCase):
                          "datos_consolidados.csv", "valoraciones_por_participante.csv", "descriptivos.csv",
                          "descriptivos_participantes.csv", "precios_geometricos_por_nivel.csv", "diferencias_porcentuales.csv",
                          "leave_one_out.csv", "conductual_constructores.csv", "pruebas_estadisticas.json",
-                         "resumen_resultados.md", "h1_valoraciones_individuales.png", "h2_trayectorias_individuales.png",
+                         "resumen_resultados.md", "h1_valoraciones_individuales.png", "h1_valoraciones_todas.png", "h2_trayectorias_individuales.png",
                          "h2_cambio_individual.png", "diferencia_porcentual_por_dificultad.png", "influencia_leave_one_out.png",
                          "precios_pulseras.png", "precios_collares.png"]
             for f in esperados:

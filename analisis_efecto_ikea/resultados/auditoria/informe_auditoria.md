@@ -1,6 +1,6 @@
 # Informe de auditoría del procesamiento de datos
 
-- Fecha de procesamiento: 2026-12-02T16:45:21
+- Fecha de procesamiento: 2026-12-11T03:13:41
 - Entrada: `..\datos` (modo **real**)
 - Los CSV originales **no se modifican**: solo se leen. Los datos procesados se exportan por separado (`datos_consolidados.csv`).
 - Ningún valor se elimina por ser extremo. El tiempo de respuesta (`response_time_s`) queda fuera de los datos procesados.
